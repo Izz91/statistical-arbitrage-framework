@@ -14,8 +14,8 @@ and volatility clustering.
 4. **Risk Analysis:** VaR/CVaR at 95-99% confidence
 
 ## Key Results
-- Identified 3 distinct volatility regimes
-- Jump frequency: X per year, mean jump size: Y%
-- 99% CVaR: Z% (tail risk quantification)
+- TBC
+- TBC
+- TBC
 
 ## Acknowledgments
